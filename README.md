@@ -6,6 +6,6 @@ Open the public prototype: https://jaellorenzo-ux.github.io/Drugstore---Prototyp
 
 The product names, images, prices, promotions, and Kruidvat comparisons are design fixtures. PDP descriptions and highlights were copied from Snowflake product data on 15 December 2026 and are embedded as a static snapshot. The site makes no runtime connection to Picnic, Snowflake, Salesforce, or a live commerce system.
 
-GitHub Pages is deployed by `.github/workflows/deploy.yml`. It expands the three `drugstore-prototype-261217-site.part-*` files, then the seven `drugstore-prototype-261217-assets-patch.part-*` files, then the `drugstore-prototype-261217-update-20261215.tar.gz` overlay with the latest page bundle and highlight icons.
+GitHub Pages is deployed by `.github/workflows/deploy.yml`. It expands the three `drugstore-prototype-261217-site.part-*` files, then the seven `drugstore-prototype-261217-assets-patch.part-*` files, then the `drugstore-prototype-261217-update-20261215.tar.gz` overlay with product copy and highlight icons, and finally `drugstore-prototype-261217-pricerow-20261215.tar.gz` with the latest page bundle. The Max white toothpaste tile and PDP header price rows show the fixed €2.89 shelf price in red without a struck-through price; the €3.99-for-2 offer still drives totals and comparisons.
 
 Picnic branding and product imagery remain the property of their respective owners. No license to reuse those assets is granted by this repository.
