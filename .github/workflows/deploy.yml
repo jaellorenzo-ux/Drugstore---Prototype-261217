@@ -31,6 +31,8 @@ jobs:
           tar -xzf site.tar.gz -C public
           cat drugstore-prototype-261217-assets-patch.part-* > assets-patch.tar.gz
           tar -xzf assets-patch.tar.gz -C public
+          tar -xzf drugstore-prototype-261217-update-20261215.tar.gz -C public
+          test -f public/assets/figma/rdp-icons/checkmark.svg
           test -f public/index.html
           test -f public/assets/figma/prototype-v18/toothpaste-product-1.png
       - name: Configure Pages
