@@ -32,6 +32,8 @@ jobs:
           cat drugstore-prototype-261217-assets-patch.part-* > assets-patch.tar.gz
           tar -xzf assets-patch.tar.gz -C public
           tar -xzf drugstore-prototype-261217-update-20261215.tar.gz -C public
+          tar -xzf drugstore-prototype-261217-pricerow-20261215.tar.gz -C public
+          test -f public/assets/index-DqjN8YWP.js
           test -f public/assets/figma/rdp-icons/checkmark.svg
           test -f public/index.html
           test -f public/assets/figma/prototype-v18/toothpaste-product-1.png
