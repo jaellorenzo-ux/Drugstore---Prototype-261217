@@ -33,7 +33,8 @@ jobs:
           tar -xzf assets-patch.tar.gz -C public
           tar -xzf drugstore-prototype-261217-update-20261215.tar.gz -C public
           tar -xzf drugstore-prototype-261217-pricerow-20261215.tar.gz -C public
-          test -f public/assets/index-DqjN8YWP.js
+          tar -xzf drugstore-prototype-261217-copy-20261216.tar.gz -C public
+          test -f public/assets/index-Zvp6oZ7J.js
           test -f public/assets/figma/rdp-icons/checkmark.svg
           test -f public/index.html
           test -f public/assets/figma/prototype-v18/toothpaste-product-1.png
